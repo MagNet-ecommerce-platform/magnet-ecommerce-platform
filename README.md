@@ -4,6 +4,10 @@ Enterprise-grade e-commerce platform built using modern web, mobile, backend, De
 
 ## Architecture
 
+Explore the [MagNet System Architecture](docs/architecture/README.md)
+for an overview of the platform's components, services,
+data flow, and cloud-native infrastructure.
+
 - Angular
 - Ionic
 - Spring Boot
